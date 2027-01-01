@@ -5,7 +5,7 @@ A machine learning web application that predicts monthly tourist arrivals to Sri
 ## Project Links
 - **GitHub Repository:** https://github.com/SanduniHewagama/Sri-Lanka-Tourism-Arrivals-ML
 - **Published Dataset:** https://github.com/SanduniHewagama/Sri-Lanka-Tourism-Arrivals-ML/blob/main/sri_lanka_tourism_cleaned.csv
-- **Public Deployment :** *(Add your Streamlit Community Cloud URL here if deployed publicly)*
+- **Public Deployment :** https://sri-lanka-tourism-arrivals-ml-6h3k5ndcjpgi8pbk7rwdnq.streamlit.app/
 
 ## Problem Statement
 Tourism is a major contributor to Sri Lanka's foreign exchange earnings and local employment. Accurately forecasting monthly tourist arrivals from key source markets helps hotels, airlines, tour operators, and government agencies plan room capacity, staffing, and marketing campaigns more effectively.
